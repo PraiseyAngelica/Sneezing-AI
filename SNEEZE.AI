@@ -1,0 +1,34 @@
+/* INVENTOR: Praisey Angelica
+   AGE     :17
+   PROJECT :SNEEZE.AI - The first biological symptom AI
+   CONCEPT :Probabilistic Digital Symptoms
+*/
+
+
+#include<graphics.h>
+#include<dos.h>
+#include<conio.h>
+void main()
+{
+   int gd = DETECT , gm;
+   initgraph(&gd,&gm,"C:\\TC \\ BGI");
+
+   // 1.Normal state
+   outtextxy(100,100,"AI:Hello,I ...");
+     delay(1000); // Wait 1 second
+
+   //2.The Tickle
+   outtextxy(100,120,"Wait... A-A-A...");
+     delay(1000); //Wait 1 second
+
+   //3.THE SNEEZE (Big text and different spot)
+      settextstyle(DEFAULT_FONT,HORIZ_DIR, 4);
+      outtextxy(100,150, "ACHOOO!!" );
+
+      setcolor(WHITE);
+      settextstyle(SMALL_FONT,HORIZ_DIR,4);
+      outtextxy(10,450, "Invented by : Praisey Angelica");
+
+	getch();
+	closegraph();
+   }
